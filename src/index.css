@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.background-container {
+  background-color: #000;
+  overflow: hidden;
+}
+.background-image {
+  transform: translateZ(0);
+  will-change: clip-path, opacity;
+}
+
